@@ -194,3 +194,12 @@ input[type="file"] { padding: 8px; }
 @media (max-width: 600px) {
   .table-scroll::before { content: "← 표를 옆으로 밀어 보세요 →"; display: block; margin-bottom: 6px; font-size: 13px; color: var(--muted); text-align: center; }
 }
+
+/* 인쇄: 배경색이 빠져도 제목이 보이게 */
+@media print {
+  .a-nav, .row button, .export-out p { display: none !important; }
+  .a-hero { background: none; }
+  .a-hero, .a-hero * { color: #000 !important; }
+  .card { break-inside: avoid; }
+  th { background: #e8edf5 !important; color: #000 !important; }
+}
