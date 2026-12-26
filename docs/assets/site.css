@@ -599,3 +599,8 @@ a:hover > .plus::before, a:hover > .plus::after, .plus:hover::before, .plus:hove
 .lb-prev { left: 8px; top: calc(50% - 50px); }
 .lb-next { right: 8px; top: calc(50% - 50px); }
 @media (max-width: 760px) { .album { columns: 2; column-gap: 8px; } .album li { margin-bottom: 8px; } .lb-close { top: 8px; right: 8px; } }
+
+/* 손가락으로 누르는 화면: 작은 글자 링크의 누르는 자리 넓히기 */
+@media (pointer: coarse) {
+  .topbar a, .saessak-note a, .board-more { display: inline-block; padding: 10px 0; }
+}
